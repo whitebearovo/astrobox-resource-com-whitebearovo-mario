@@ -1,0 +1,107 @@
+{
+  "item": {
+    "id": "com.whitebearovo.mario",
+    "restype": "quick_app",
+    "name": "馬力歐兄弟",
+    "description": "《馬力歐兄弟》是專為小米穿戴裝置打造的 Vela 原生橫向闖關遊戲。收錄 10 大世界共 40 道復古像素關卡，重現頂磚、吃菇、踩怪與奪旗玩法；全面適配手環窄屏、Pro 方屏與圓屏手錶，支援單手自動跑、震動回饋與存檔，僅 68 KB 輕量流暢，抬腕重溫經典！",
+    "preview": [
+      "media/key_visual.png",
+      "media/preview_game_pro.png",
+      "media/preview_home_band10.png",
+      "media/preview_home_pro.png",
+      "media/preview_levels_pro.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "mahirusaikou",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.mario.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
